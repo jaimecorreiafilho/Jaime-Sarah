@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sarah ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5; /* Fundo cinza claro elegante */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ocupa a altura total da tela do celular */
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Estilo do Botão */
+        #botao-surpresa {
+            background: linear-gradient(135deg, #ff6b6b, #ee5253); /* Gradiente Romântico */
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(238, 82, 83, 0.4);
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            z-index: 10;
+        }
+
+        #botao-surpresa:active {
+            transform: scale(0.95); /* Efeito de clique */
+        }
+
+        /* O Container da Foto (Escondido no início) */
+        #container-foto {
+            display: none;
+            text-align: center;
+            animation: fadeIn 1s ease-out;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        /* Estilo da Imagem */
+        img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 5px solid white;
+        }
+
+        h2 {
+            color: #333;
+            margin-top: 20px;
+            font-weight: 300;
+        }
+
+        /* Animação de aparecer suave */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <button id="botao-surpresa" onclick="mostrarSurpresa()">Sarah, clica aqui</button>
+
+    <div id="container-foto">
+        <img src="gato.jpg" alt="Foto Surpresa">
+        <h2>Olha quem veio te dar Oi! 😻</h2>
+    </div>
+
+    <script>
+        function mostrarSurpresa() {
+            const botao = document.getElementById('botao-surpresa');
+            const foto = document.getElementById('container-foto');
+
+            // Esconde o botão
+            botao.style.display = 'none';
+
+            // Mostra a foto
+            foto.style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
